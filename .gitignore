@@ -1,0 +1,53 @@
+# Secrets & Environment
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# ChromaDB vector store (generated, can be rebuilt)
+chroma_db/
+chroma_db_*/
+
+# SQLite & runtime databases
+*.db
+*.sqlite3
+
+# Uploaded files
+uploads/
+*.docx
+*.pdf
+*.txt
+
+# pytest
+.pytest_cache/
+htmlcov/
+.coverage
+*.cover
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+Thumbs.db
+
+# Claude Code
+.claude/

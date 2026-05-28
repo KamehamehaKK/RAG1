@@ -25,9 +25,7 @@ chroma_db_*/
 
 # Uploaded files
 uploads/
-*.docx
-*.pdf
-*.txt
+data/*.txt
 
 # pytest
 .pytest_cache/

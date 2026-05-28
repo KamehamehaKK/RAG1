@@ -1,0 +1,13 @@
+chromadb
+langchain-text-splitters
+langchain-core
+langchain-openai
+sentence-transformers
+fastapi
+uvicorn
+python-docx
+PyMuPDF
+python-dotenv
+streamlit
+pytest
+httpx
